@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 01 - HTML Semântico | Davi Monteiro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- ESTILOS GERAIS --- */
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            background-color: #f4f7f6; /* Um cinza bem claro para o fundo */
+            color: #333;
+        }
+
+        /* --- LAYOUT PRINCIPAL --- */
+        .container {
+            max-width: 960px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        /* --- CABEÇALHO E RODAPÉ --- */
+        header, footer {
+            background-color: #2c3e50; /* Azul escuro */
+            color: #ecf0f1; /* Cinza claro (quase branco) */
+            text-align: center;
+            padding: 20px 0;
+            margin-bottom: 20px;
+        }
+        
+        footer {
+            margin-top: 40px;
+            margin-bottom: 0;
+        }
+
+        /* --- MENU DE NAVEGAÇÃO --- */
+        nav {
+            background-color: #34495e; /* Azul um pouco mais claro */
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        nav li {
+            display: inline-block;
+            margin: 0 15px;
+        }
+        nav a {
+            color: #ecf0f1;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #1abc9c; /* Verde/Azul claro para efeito hover */
+        }
+
+        /* --- SEÇÕES DE CONTEÚDO --- */
+        section {
+            background-color: #ffffff;
+            padding: 25px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        /* --- TÍTULOS E TEXTOS --- */
+        h1, h2, h3 {
+            color: #2c3e50;
+        }
+        h2 {
+            border-bottom: 2px solid #1abc9c;
+            padding-bottom: 10px;
+        }
+
+        /* --- IMAGENS E FIGURAS --- */
+        figure {
+            margin: 10px 0;
+            text-align: center;
+        }
+        figure img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+        figcaption {
+            font-size: 0.9em;
+            color: #777;
+            margin-top: 8px;
+        }
+        
+        /* --- ESTILIZAÇÃO DAS TABELAS --- */
+        table {
+            width: 100%;
+            border-collapse: collapse; /* Remove o espaçamento entre as células */
+            margin-top: 20px;
+        }
+        caption {
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #34495e;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        thead th {
+            background-color: #34495e;
+            color: white;
+        }
+        /* Efeito "zebra" para melhor legibilidade */
+        tbody tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        tbody tr:hover {
+            background-color: #e0f7fa; /* Destaque ao passar o mouse */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Atividade de HTML Semântico</h1>
+    </header>
+
+    <div class="container">
+        <nav>
+            <ul>
+                <li><a href="#listas">Listas</a></li>
+                <li><a href="#imagens">Imagens</a></li>
+                <li><a href="#tabelas">Tabelas</a></li>
+                <li><a href="sobre.html">Sobre (Link Relativo)</a></li>
+                <li><a href="https://www.google.com" target="_blank">Google (Link Absoluto)</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section id="listas">
+                <h2>Listas</h2>
+                <h3>Lista Não Ordenada</h3>
+                <ul>
+                    <li>Maçã</li>
+                    <li>Banana</li>
+                    <li>Abacaxi</li>
+                    <li>Abacate</li>
+                    <li>Uva</li>
+                </ul>
+
+                <h3>Lista Ordenada</h3>
+                <ol>
+                    <li>Acordar</li>
+                    <li>Escovar os dentes</li>
+                    <li>Tomar café</li>
+                    <li>Estudar</li>
+                    <li>Dormir</li>
+                </ol>
+
+                <h3>Lista de Definição</h3>
+                <dl>
+                    <dt>HTML</dt>
+                    <dd>Linguagem para criar sites.</dd>
+                    <dt>CSS</dt>
+                    <dd>Estiliza os elementos HTML.</dd>
+                    <dt>JavaScript</dt>
+                    <dd>Adiciona interatividade aos sites.</dd>
+                </dl>
+            </section>
+
+  <section id="imagens">
+                <h2>Conceitos Visuais do Projeto</h2>
+                <h3>Construção e Estrutura Web</h3>
+                <figure>
+                    <img src="img/web_development.jpg" alt="Representação visual do desenvolvimento web com código HTML/CSS e design de interface." width="400">
+                    <figcaption>Visualizando a construção de um site, combinando código e design.</figcaption>
+                </figure>
+
+                <h3>Organização de Dados e Conteúdo Musical</h3>
+                <figure>
+                    <img src="img/data_music_display.jpg" alt="Interface digital exibindo uma tabela de álbuns de música e elementos visuais de áudio." width="400">
+                    <figcaption>Organização de informações em tabelas, com um toque musical dos Beatles.</figcaption>
+                </figure>
+            </section>
+            <section id="tabelas">
+                <h2>Tabelas</h2>
+                
+                <article>
+                    <h3>Tabela de Educação Profissional</h3>
+                    <table>
+                        <caption>Educação Profissional - Brasil x SC (2014)</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Indicador</th>
+                                <th scope="col">Brasil</th>
+                                <th scope="col">Santa Catarina (SC)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Matrículas totais</td>
+                                <td>1.741.528</td>
+                                <td>67.325</td>
+                            </tr>
+                            <tr>
+                                <td>Crescimento de novas matrículas</td>
+                                <td>11,7%</td>
+                                <td>3,1%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </article>
+
+                <article>
+                    <h3>Tabela IDEB</h3>
+                    <table>
+                         <caption>Índice de Desenvolvimento da Educação Básica (IDEB) - Brasil x SC</caption>
+                         <thead>
+                             <tr>
+                                 <th scope="col" rowspan="2">Nível de Ensino</th>
+                                 <th scope="colgroup" colspan="2">2013</th>
+                                 <th scope="colgroup" colspan="2">2015</th>
+                                 <th scope="colgroup" colspan="2">2017</th>
+                             </tr>
+                             <tr>
+                                 <th scope="col">Brasil</th>
+                                 <th scope="col">SC</th>
+                                 <th scope="col">Brasil</th>
+                                 <th scope="col">SC</th>
+                                 <th scope="col">Brasil</th>
+                                 <th scope="col">SC</th>
+                             </tr>
+                         </thead>
+                         <tbody>
+                             <tr>
+                                 <th scope="row">Anos Iniciais</th>
+                                 <td>4,7</td>
+                                 <td>5,5</td>
+                                 <td>5,2</td>
+                                 <td>5,8</td>
+                                 <td>5,5</td>
+                                 <td>6,0</td>
+                             </tr>
+                             <tr>
+                                 <th scope="row">Anos Finais</th>
+                                 <td>4,4</td>
+                                 <td>5,1</td>
+                                 <td>4,7</td>
+                                 <td>5,5</td>
+                                 <td>5,0</td>
+                                 <td>5,7</td>
+                             </tr>
+                             <tr>
+                                 <th scope="row">Ensino Médio</th>
+                                 <td>3,9</td>
+                                 <td>4,4</td>
+                                 <td>4,3</td>
+                                 <td>4,7</td>
+                                 <td>4,7</td>
+                                 <td>5,2</td>
+                             </tr>
+                         </tbody>
+                    </table>
+                </article>
+                
+                <article>
+                    <h3>Discografia dos Beatles</h3>
+                    <table>
+                        <caption>Discografia Selecionada dos Beatles</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Álbum</th>
+                                <th scope="col">Ano</th>
+                                <th scope="col">Capa</th>
+                                <th scope="col">Observações</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Abbey Road</td>
+                                <td>1969</td>
+                                <td><img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Abbey_Road.png" alt="Capa do álbum Abbey Road" width="100"></td>
+                                <td>Considerado um dos maiores álbuns de todos os tempos.</td>
+                            </tr>
+                            <tr>
+                                <td>Let It Be</td>
+                                <td>1970</td>
+                                <td><img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Let_It_Be.jpg" alt="Capa do álbum Let It Be" width="100"></td>
+                                <td>Último álbum dos Beatles, lançado após a separação da banda.</td>
+                            </tr>
+                             <tr>
+                                <td>Revolver</td>
+                                <td>1966</td>
+                                <td><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/The_Beatles_-_Revolver.jpg" alt="Capa do álbum Revolver" width="100"></td>
+                                <td>Um marco na música, com uma mistura de rock experimental e psicodelia.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </article>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Todos os direitos reservados.</p>
+        <p>Desenvolvido por: <strong>Davi Monteiro</strong></p>
+    </footer>
+
+</body>
+</html>
